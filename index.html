@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vehicle Rental System</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="header-content">
+        <h1>
+          <span class="icon">🚗</span>
+          Vehicle Rental System
+        </h1>
+        <p class="subtitle">Manage your fleet with ease</p>
+      </div>
+    </header>
+
+    <nav class="nav-tabs">
+      <button class="nav-btn active" onclick="showPage('vehicles')" data-page="vehicles">
+        <span class="btn-icon">🚙</span>
+        <span>Vehicles</span>
+      </button>
+      <button class="nav-btn" onclick="showPage('customers')" data-page="customers">
+        <span class="btn-icon">👥</span>
+        <span>Customers</span>
+      </button>
+      <button class="nav-btn" onclick="showPage('rentals')" data-page="rentals">
+        <span class="btn-icon">📋</span>
+        <span>Rentals</span>
+      </button>
+    </nav>
+
+    <main id="content"></main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
